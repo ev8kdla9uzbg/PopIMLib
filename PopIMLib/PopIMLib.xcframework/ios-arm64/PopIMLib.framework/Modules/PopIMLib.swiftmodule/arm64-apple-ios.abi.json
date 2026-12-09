@@ -218629,7 +218629,7 @@
     {
       "filePath": "\/Users\/admin\/builds\/gSFghXJKB\/0\/im-services\/im-sdk-ios\/PopIMLib\/Private\/5Network\/PopIMCommonQueryParams.swift",
       "kind": "BooleanLiteral",
-      "offset": 2366,
+      "offset": 2438,
       "length": 5,
       "value": "false"
     },
@@ -219161,21 +219161,21 @@
     {
       "filePath": "\/Users\/admin\/builds\/gSFghXJKB\/0\/im-services\/im-sdk-ios\/PopIMLib\/Private\/4DataBase\/PopIMDataBase+Message.swift",
       "kind": "StringLiteral",
-      "offset": 78233,
+      "offset": 80062,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/admin\/builds\/gSFghXJKB\/0\/im-services\/im-sdk-ios\/PopIMLib\/Private\/4DataBase\/PopIMDataBase+Message.swift",
       "kind": "IntegerLiteral",
-      "offset": 78255,
+      "offset": 80084,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/admin\/builds\/gSFghXJKB\/0\/im-services\/im-sdk-ios\/PopIMLib\/Private\/4DataBase\/PopIMDataBase+Message.swift",
       "kind": "StringLiteral",
-      "offset": 81999,
+      "offset": 83828,
       "length": 2,
       "value": "\"\""
     },
@@ -219819,7 +219819,7 @@
     {
       "filePath": "\/Users\/admin\/builds\/gSFghXJKB\/0\/im-services\/im-sdk-ios\/PopIMLib\/Private\/7Model\/PopIMRepository.swift",
       "kind": "BooleanLiteral",
-      "offset": 8682,
+      "offset": 8883,
       "length": 4,
       "value": "true"
     },
@@ -222395,7 +222395,7 @@
     {
       "filePath": "\/Users\/admin\/builds\/gSFghXJKB\/0\/im-services\/im-sdk-ios\/PopIMLib\/Private\/3Message\/PopIMMessageManager+Operation.swift",
       "kind": "IntegerLiteral",
-      "offset": 18225,
+      "offset": 18939,
       "length": 1,
       "value": "0"
     },
@@ -222866,14 +222866,14 @@
       "kind": "StringLiteral",
       "offset": 300,
       "length": 7,
-      "value": "\"1.1.9\""
+      "value": "\"1.2.0\""
     },
     {
       "filePath": "\/Users\/admin\/builds\/gSFghXJKB\/0\/im-services\/im-sdk-ios\/PopIMLib\/Private\/1common\/PopIMCoreClient.swift",
       "kind": "StringLiteral",
       "offset": 347,
       "length": 14,
-      "value": "\"202611181430\""
+      "value": "\"202612091400\""
     },
     {
       "filePath": "\/Users\/admin\/builds\/gSFghXJKB\/0\/im-services\/im-sdk-ios\/PopIMLib\/Private\/1common\/PopIMCoreClient.swift",
